@@ -1,7 +1,48 @@
 {
- "updated": "2026-11-30T13:51:34+09:00",
+ "updated": "2026-12-01T02:38:22+09:00",
  "errors": [],
  "items": [
+  {
+   "prize": "80만원",
+   "prize_won": 800000,
+   "prize_first": null,
+   "target": "대학생, 직장인/일반인",
+   "univ": true,
+   "topic": "금산 약초 브랜드·상품 스토리 (나머지 3개는 선발 안내 때 공개)",
+   "tags": [
+    "AI",
+    "데이터",
+    "공공",
+    "교육"
+   ],
+   "event_start": null,
+   "event_end": null,
+   "event_text": null,
+   "weekend": null,
+   "place": null,
+   "region": null,
+   "online": false,
+   "inperson": true,
+   "travel": false,
+   "solo": true,
+   "team_size": "3~5인",
+   "hack_mentions": 5,
+   "paid": false,
+   "fee": "무료",
+   "noncash": false,
+   "apply_start": "2026-11-30",
+   "id": "linkareer-367844",
+   "source": "링커리어",
+   "kind": "core",
+   "title": "[짓다 해커톤] NEXT GEUMSAN 중부대 AI 해커톤 12/15~16",
+   "host": "팀모노리스",
+   "deadline": "2026-12-13",
+   "url": "https://linkareer.com/activity/367844",
+   "merged_ids": [
+    "linkareer-367844"
+   ],
+   "first_seen": "2026-12-01T02:38:22+09:00"
+  },
   {
    "prize": "180만원",
    "prize_won": 1800000,
@@ -193,7 +234,7 @@
    "kind": "core",
    "title": "제1회 서울국제AI광고영상제 (SIADAFF)",
    "host": "(주)케이미디어진흥원",
-   "deadline": "2027-01-07",
+   "deadline": "2027-01-08",
    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&ix=112508",
    "merged_ids": [
     "wevity-112508"
@@ -201,10 +242,10 @@
    "first_seen": "2026-11-23T13:26:51+09:00"
   },
   {
-   "prize": "300만원",
+   "prize": "300만 원",
    "prize_won": 3000000,
    "prize_first": "홈페이지 https://allmice.org",
-   "target": "대상 제한 없음",
+   "target": null,
    "univ": false,
    "topic": null,
    "tags": [
@@ -221,20 +262,18 @@
    "travel": false,
    "solo": null,
    "team_size": null,
-   "hack_mentions": 2,
+   "hack_mentions": 3,
    "paid": false,
    "fee": "무료",
    "noncash": false,
-   "apply_start": "2026-11-20",
-   "id": "linkareer-365981",
-   "source": "링커리어 · 위비티",
+   "id": "wevity-112475",
+   "source": "위비티",
    "kind": "core",
-   "title": "2026 포항 MICE 창업 해커톤",
+   "title": "[삭제] 2026 포항 MICE 창업 해커톤",
    "host": "포항시",
-   "deadline": "2026-11-30",
-   "url": "https://linkareer.com/activity/365981",
+   "deadline": "2026-12-02",
+   "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&ix=112475",
    "merged_ids": [
-    "linkareer-365981",
     "wevity-112475"
    ],
    "first_seen": "2026-11-20T14:40:00+09:00"
@@ -281,46 +320,6 @@
    "first_seen": "2026-11-18T00:02:29+09:00"
   },
   {
-   "prize": "1,000만원",
-   "prize_won": 10000000,
-   "prize_first": null,
-   "target": "대학생, 직장인/일반인",
-   "univ": true,
-   "topic": null,
-   "tags": [
-    "AI",
-    "교육",
-    "게임"
-   ],
-   "event_start": "2027-01-30",
-   "event_end": "2027-01-30",
-   "event_text": "시상 발표 (2027. 01. 30)",
-   "weekend": true,
-   "place": null,
-   "region": null,
-   "online": false,
-   "inperson": true,
-   "travel": false,
-   "solo": null,
-   "team_size": null,
-   "hack_mentions": 0,
-   "paid": null,
-   "fee": null,
-   "noncash": false,
-   "apply_start": "2026-10-26",
-   "id": "linkareer-359841",
-   "source": "링커리어",
-   "kind": "loose",
-   "title": "[한국프로세스혁신협회] 2026 AI 서비스 기획 공모전",
-   "host": "한국프로세스혁신협회",
-   "deadline": "2026-11-30",
-   "url": "https://linkareer.com/activity/359841",
-   "merged_ids": [
-    "linkareer-359841"
-   ],
-   "first_seen": "2026-10-27T20:11:25+09:00"
-  },
-  {
    "prize": "30만원",
    "prize_won": 300000,
    "prize_first": "30만원",
@@ -353,7 +352,7 @@
    "kind": "core",
    "title": "2026 AI 플레이 콘텐츠 제작 공모전",
    "host": "중앙대학교",
-   "deadline": "2026-12-31",
+   "deadline": "2027-01-01",
    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&ix=111800",
    "merged_ids": [
     "wevity-111800",
