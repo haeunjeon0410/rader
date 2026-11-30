@@ -1,7 +1,45 @@
 {
- "updated": "2026-11-30T08:26:19+09:00",
+ "updated": "2026-11-30T13:51:34+09:00",
  "errors": [],
  "items": [
+  {
+   "prize": "180만원",
+   "prize_won": 1800000,
+   "prize_first": null,
+   "target": "대상 제한 없음",
+   "univ": false,
+   "topic": null,
+   "tags": [
+    "AI"
+   ],
+   "event_start": null,
+   "event_end": null,
+   "event_text": null,
+   "weekend": null,
+   "place": null,
+   "region": null,
+   "online": false,
+   "inperson": false,
+   "travel": false,
+   "solo": null,
+   "team_size": null,
+   "hack_mentions": 1,
+   "paid": false,
+   "fee": "무료",
+   "noncash": false,
+   "apply_start": "2026-11-28",
+   "id": "linkareer-367661",
+   "source": "링커리어",
+   "kind": "core",
+   "title": "YAPP × 구름 2026 얍커톤",
+   "host": "YAPP",
+   "deadline": "2026-12-05",
+   "url": "https://linkareer.com/activity/367661",
+   "merged_ids": [
+    "linkareer-367661"
+   ],
+   "first_seen": "2026-11-30T13:51:34+09:00"
+  },
   {
    "prize": "50만원",
    "prize_won": 500000,
@@ -155,7 +193,7 @@
    "kind": "core",
    "title": "제1회 서울국제AI광고영상제 (SIADAFF)",
    "host": "(주)케이미디어진흥원",
-   "deadline": "2027-01-08",
+   "deadline": "2027-01-07",
    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&ix=112508",
    "merged_ids": [
     "wevity-112508"
@@ -315,7 +353,7 @@
    "kind": "core",
    "title": "2026 AI 플레이 콘텐츠 제작 공모전",
    "host": "중앙대학교",
-   "deadline": "2027-01-01",
+   "deadline": "2026-12-31",
    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&ix=111800",
    "merged_ids": [
     "wevity-111800",
