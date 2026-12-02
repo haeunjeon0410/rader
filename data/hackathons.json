@@ -1,7 +1,83 @@
 {
- "updated": "2026-12-01T17:00:21+09:00",
+ "updated": "2026-12-02T18:38:55+09:00",
  "errors": [],
  "items": [
+  {
+   "prize": "100만원",
+   "prize_won": 1000000,
+   "prize_first": null,
+   "target": "대상 제한 없음",
+   "univ": false,
+   "topic": null,
+   "tags": [
+    "AI"
+   ],
+   "event_start": null,
+   "event_end": null,
+   "event_text": null,
+   "weekend": null,
+   "place": null,
+   "region": null,
+   "online": false,
+   "inperson": false,
+   "travel": false,
+   "solo": null,
+   "team_size": null,
+   "hack_mentions": 0,
+   "paid": null,
+   "fee": null,
+   "noncash": false,
+   "apply_start": "2026-12-02",
+   "id": "linkareer-368430",
+   "source": "링커리어",
+   "kind": "core",
+   "title": "[데이콘] 월간 해커톤: HUMAN IN THE LOOP(~01/04)",
+   "host": "데이콘 주식회사",
+   "deadline": "2027-01-04",
+   "url": "https://linkareer.com/activity/368430",
+   "merged_ids": [
+    "linkareer-368430"
+   ],
+   "first_seen": "2026-12-02T18:38:55+09:00"
+  },
+  {
+   "prize": "20만원",
+   "prize_won": 200000,
+   "prize_first": null,
+   "target": "대상 제한 없음",
+   "univ": false,
+   "topic": null,
+   "tags": [
+    "AI"
+   ],
+   "event_start": null,
+   "event_end": null,
+   "event_text": null,
+   "weekend": null,
+   "place": null,
+   "region": null,
+   "online": false,
+   "inperson": false,
+   "travel": false,
+   "solo": null,
+   "team_size": null,
+   "hack_mentions": 0,
+   "paid": null,
+   "fee": null,
+   "noncash": false,
+   "apply_start": "2026-12-01",
+   "id": "linkareer-368357",
+   "source": "링커리어",
+   "kind": "loose",
+   "title": "제1회 선봄 AI 박람회 - AI로 만든 서비스 부업 상품 공모전",
+   "host": "선봄(SEONBOM)",
+   "deadline": "2026-12-14",
+   "url": "https://linkareer.com/activity/368357",
+   "merged_ids": [
+    "linkareer-368357"
+   ],
+   "first_seen": "2026-12-02T18:38:55+09:00"
+  },
   {
    "prize": "200만원",
    "prize_won": 2000000,
@@ -29,14 +105,15 @@
    "noncash": false,
    "apply_start": "2026-12-03",
    "id": "wevity-112665",
-   "source": "위비티",
+   "source": "위비티 · 링커리어",
    "kind": "core",
    "title": "FLIP 48 충주 48시간 지역 문제해결 해커톤 참가자 모집",
    "host": "국립한국교통대학교 앵커사업단",
    "deadline": "2026-12-14",
    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&ix=112665",
    "merged_ids": [
-    "wevity-112665"
+    "wevity-112665",
+    "linkareer-368351"
    ],
    "first_seen": "2026-12-01T17:00:21+09:00"
   },
@@ -309,7 +386,7 @@
    "kind": "core",
    "title": "[삭제] 2026 포항 MICE 창업 해커톤",
    "host": "포항시",
-   "deadline": "2026-12-01",
+   "deadline": "2026-12-02",
    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&ix=112475",
    "merged_ids": [
     "wevity-112475"
