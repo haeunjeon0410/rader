@@ -1,7 +1,86 @@
 {
- "updated": "2026-12-02T18:38:55+09:00",
+ "updated": "2026-12-03T23:00:35+09:00",
  "errors": [],
  "items": [
+  {
+   "prize": "50만원",
+   "prize_won": 500000,
+   "prize_first": "50만원",
+   "target": "일반인, 대학생, 기타",
+   "univ": true,
+   "topic": null,
+   "tags": [
+    "AI",
+    "교육",
+    "창업"
+   ],
+   "event_start": "2026-12-15",
+   "event_end": "2026-12-16",
+   "event_text": "본대회: 12월 15일(화) ~ 16일(수), KT 대전인재개발원",
+   "weekend": false,
+   "place": null,
+   "region": "대전",
+   "online": false,
+   "inperson": true,
+   "travel": false,
+   "solo": null,
+   "team_size": "3~5인",
+   "hack_mentions": 1,
+   "paid": null,
+   "fee": null,
+   "noncash": false,
+   "apply_start": "2026-11-17",
+   "id": "wevity-112705",
+   "source": "위비티",
+   "kind": "core",
+   "title": "[대전] NEXT GEUMSAN 중부대학교 AI 해커톤 창업 디자인 경진대회",
+   "host": "중부대학교 도농복합경제지원센터",
+   "deadline": "2026-12-13",
+   "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&ix=112705",
+   "merged_ids": [
+    "wevity-112705"
+   ],
+   "first_seen": "2026-12-03T23:00:35+09:00"
+  },
+  {
+   "prize": null,
+   "prize_won": null,
+   "prize_first": null,
+   "target": "대상 제한 없음",
+   "univ": false,
+   "topic": null,
+   "tags": [
+    "AI",
+    "게임"
+   ],
+   "event_start": null,
+   "event_end": null,
+   "event_text": null,
+   "weekend": null,
+   "place": null,
+   "region": null,
+   "online": false,
+   "inperson": false,
+   "travel": false,
+   "solo": null,
+   "team_size": null,
+   "hack_mentions": 4,
+   "paid": false,
+   "fee": "없음",
+   "noncash": true,
+   "apply_start": "2026-12-03",
+   "id": "linkareer-368794",
+   "source": "링커리어",
+   "kind": "core",
+   "title": "[HACK:ON] AI 게임 해커톤 2026, 로블록스·마인크래프트로 우리 동네 축제 만들기",
+   "host": "해커온",
+   "deadline": "2026-12-12",
+   "url": "https://linkareer.com/activity/368794",
+   "merged_ids": [
+    "linkareer-368794"
+   ],
+   "first_seen": "2026-12-03T23:00:35+09:00"
+  },
   {
    "prize": "100만원",
    "prize_won": 1000000,
@@ -386,7 +465,7 @@
    "kind": "core",
    "title": "[삭제] 2026 포항 MICE 창업 해커톤",
    "host": "포항시",
-   "deadline": "2026-12-02",
+   "deadline": "2026-12-03",
    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&ix=112475",
    "merged_ids": [
     "wevity-112475"
