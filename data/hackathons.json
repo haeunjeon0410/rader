@@ -1,7 +1,48 @@
 {
- "updated": "2026-12-03T23:00:35+09:00",
+ "updated": "2026-12-04T18:21:15+09:00",
  "errors": [],
  "items": [
+  {
+   "prize": null,
+   "prize_won": null,
+   "prize_first": null,
+   "target": "대상 제한 없음",
+   "univ": false,
+   "topic": null,
+   "tags": [
+    "AI",
+    "데이터",
+    "환경",
+    "교육"
+   ],
+   "event_start": "2026-12-07",
+   "event_end": "2026-12-07",
+   "event_text": "나만의 AI 에이전트를 만들어보는 해커톤을 준비했습니다. 12월 7일부터 21일까지 랭체인 Deep Agents 로 한 사람의 업무·학습·생활을 돕는 AI 에이전",
+   "weekend": false,
+   "place": "온라인 · 서울 (한국 시간 기준)",
+   "region": "서울",
+   "online": false,
+   "inperson": true,
+   "travel": false,
+   "solo": null,
+   "team_size": null,
+   "hack_mentions": 6,
+   "paid": null,
+   "fee": null,
+   "noncash": true,
+   "apply_start": "2026-12-07",
+   "id": "linkareer-369171",
+   "source": "링커리어",
+   "kind": "core",
+   "title": "2026 LangChain Personal Agent Hackathon",
+   "host": "(주)인공지능팩토리",
+   "deadline": "2026-12-21",
+   "url": "https://linkareer.com/activity/369171",
+   "merged_ids": [
+    "linkareer-369171"
+   ],
+   "first_seen": "2026-12-04T18:21:15+09:00"
+  },
   {
    "prize": "50만원",
    "prize_won": 500000,
@@ -465,7 +506,7 @@
    "kind": "core",
    "title": "[삭제] 2026 포항 MICE 창업 해커톤",
    "host": "포항시",
-   "deadline": "2026-12-03",
+   "deadline": "2026-12-04",
    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&ix=112475",
    "merged_ids": [
     "wevity-112475"
