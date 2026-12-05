@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T23:50:07+09:00",
+ "updated": "2026-12-06T08:33:24+09:00",
  "errors": [],
  "items": [
   {
@@ -76,7 +76,7 @@
    "kind": "core",
    "title": "[대전] NEXT GEUMSAN 중부대학교 AI 해커톤 창업 디자인 경진대회",
    "host": "중부대학교 도농복합경제지원센터",
-   "deadline": "2026-12-13",
+   "deadline": "2026-12-14",
    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&ix=112705",
    "merged_ids": [
     "wevity-112705"
@@ -229,7 +229,7 @@
    "kind": "core",
    "title": "FLIP 48 충주 48시간 지역 문제해결 해커톤 참가자 모집",
    "host": "국립한국교통대학교 앵커사업단",
-   "deadline": "2026-12-14",
+   "deadline": "2026-12-15",
    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&ix=112665",
    "merged_ids": [
     "wevity-112665",
@@ -277,44 +277,6 @@
     "linkareer-367844"
    ],
    "first_seen": "2026-12-01T02:38:22+09:00"
-  },
-  {
-   "prize": "180만원",
-   "prize_won": 1800000,
-   "prize_first": null,
-   "target": "대상 제한 없음",
-   "univ": false,
-   "topic": null,
-   "tags": [
-    "AI"
-   ],
-   "event_start": null,
-   "event_end": null,
-   "event_text": null,
-   "weekend": null,
-   "place": null,
-   "region": null,
-   "online": false,
-   "inperson": false,
-   "travel": false,
-   "solo": null,
-   "team_size": null,
-   "hack_mentions": 1,
-   "paid": false,
-   "fee": "무료",
-   "noncash": false,
-   "apply_start": "2026-11-28",
-   "id": "linkareer-367661",
-   "source": "링커리어",
-   "kind": "core",
-   "title": "YAPP × 구름 2026 얍커톤",
-   "host": "YAPP",
-   "deadline": "2026-12-05",
-   "url": "https://linkareer.com/activity/367661",
-   "merged_ids": [
-    "linkareer-367661"
-   ],
-   "first_seen": "2026-11-30T13:51:34+09:00"
   },
   {
    "prize": "50만원",
@@ -469,7 +431,7 @@
    "kind": "core",
    "title": "제1회 서울국제AI광고영상제 (SIADAFF)",
    "host": "(주)케이미디어진흥원",
-   "deadline": "2027-01-07",
+   "deadline": "2027-01-08",
    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&ix=112508",
    "merged_ids": [
     "wevity-112508"
@@ -486,10 +448,10 @@
    "tags": [
     "창업"
    ],
-   "event_start": "2026-12-04",
-   "event_end": "2026-12-05",
-   "event_text": "일시: 2026. 12. 4.(금) 15:00 ~ 12. 5.(토) 12:00 (1박 2일)",
-   "weekend": true,
+   "event_start": null,
+   "event_end": null,
+   "event_text": null,
+   "weekend": null,
    "place": "베니키아호텔포항",
    "region": "경북",
    "online": false,
@@ -506,7 +468,7 @@
    "kind": "core",
    "title": "[삭제] 2026 포항 MICE 창업 해커톤",
    "host": "포항시",
-   "deadline": "2026-12-05",
+   "deadline": "2026-12-07",
    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&ix=112475",
    "merged_ids": [
     "wevity-112475"
@@ -587,7 +549,7 @@
    "kind": "core",
    "title": "2026 AI 플레이 콘텐츠 제작 공모전",
    "host": "중앙대학교",
-   "deadline": "2026-12-31",
+   "deadline": "2027-01-01",
    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&ix=111800",
    "merged_ids": [
     "wevity-111800",
