@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11T13:55:14+09:00",
+ "updated": "2026-12-12T07:34:30+09:00",
  "errors": [],
  "items": [
   {
    "prize": "1,100만원",
    "prize_won": 11000000,
-   "prize_first": null,
+   "prize_first": "500만원",
    "target": "대학생, 직장인/일반인",
    "univ": true,
    "topic": null,
@@ -32,14 +32,15 @@
    "noncash": false,
    "apply_start": "2026-12-08",
    "id": "linkareer-370690",
-   "source": "링커리어",
+   "source": "링커리어 · 위비티",
    "kind": "core",
    "title": "BAGELJAM : CAMPUS — 서울대학교 AI 게임잼",
    "host": "베이글코드",
    "deadline": "2026-12-20",
    "url": "https://linkareer.com/activity/370690",
    "merged_ids": [
-    "linkareer-370690"
+    "linkareer-370690",
+    "wevity-112810"
    ],
    "first_seen": "2026-12-11T13:55:14+09:00"
   },
@@ -117,7 +118,7 @@
    "kind": "core",
    "title": "[대전] NEXT GEUMSAN 중부대학교 AI 해커톤 창업 디자인 경진대회",
    "host": "중부대학교 도농복합경제지원센터",
-   "deadline": "2026-12-13",
+   "deadline": "2026-12-14",
    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&ix=112705",
    "merged_ids": [
     "wevity-112705"
@@ -270,7 +271,7 @@
    "kind": "core",
    "title": "FLIP 48 충주 48시간 지역 문제해결 해커톤 참가자 모집",
    "host": "국립한국교통대학교 앵커사업단",
-   "deadline": "2026-12-14",
+   "deadline": "2026-12-15",
    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&ix=112665",
    "merged_ids": [
     "wevity-112665",
@@ -320,44 +321,6 @@
    "first_seen": "2026-12-01T02:38:22+09:00"
   },
   {
-   "prize": "50만원",
-   "prize_won": 500000,
-   "prize_first": null,
-   "target": "대상 제한 없음",
-   "univ": false,
-   "topic": null,
-   "tags": [
-    "AI"
-   ],
-   "event_start": "2026-12-12",
-   "event_end": "2026-12-18",
-   "event_text": "심사: 12월 12일(토)~12월 18일(금)",
-   "weekend": true,
-   "place": null,
-   "region": null,
-   "online": false,
-   "inperson": false,
-   "travel": false,
-   "solo": null,
-   "team_size": null,
-   "hack_mentions": 0,
-   "paid": null,
-   "fee": null,
-   "noncash": false,
-   "apply_start": "2026-10-06",
-   "id": "linkareer-366278",
-   "source": "링커리어",
-   "kind": "loose",
-   "title": "AI학과 2026『일상의 편리를 위한 AI서비스개발 공모전』",
-   "host": "세종사이버대학교 AI학과",
-   "deadline": "2026-12-11",
-   "url": "https://linkareer.com/activity/366278",
-   "merged_ids": [
-    "linkareer-366278"
-   ],
-   "first_seen": "2026-11-24T01:41:50+09:00"
-  },
-  {
    "prize": "100만원",
    "prize_won": 1000000,
    "prize_first": "100만원",
@@ -391,7 +354,7 @@
    "kind": "core",
    "title": "제1회 서울국제AI광고영상제 (SIADAFF)",
    "host": "(주)케이미디어진흥원",
-   "deadline": "2027-01-07",
+   "deadline": "2027-01-08",
    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&ix=112508",
    "merged_ids": [
     "wevity-112508"
@@ -428,7 +391,7 @@
    "kind": "core",
    "title": "[삭제] 2026 포항 MICE 창업 해커톤",
    "host": "포항시",
-   "deadline": "2026-12-11",
+   "deadline": "2026-12-13",
    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&ix=112475",
    "merged_ids": [
     "wevity-112475"
@@ -509,7 +472,7 @@
    "kind": "core",
    "title": "2026 AI 플레이 콘텐츠 제작 공모전",
    "host": "중앙대학교",
-   "deadline": "2026-12-31",
+   "deadline": "2027-01-01",
    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&ix=111800",
    "merged_ids": [
     "wevity-111800",
