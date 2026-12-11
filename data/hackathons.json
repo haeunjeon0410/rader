@@ -1,7 +1,48 @@
 {
- "updated": "2026-12-10T20:51:38+09:00",
+ "updated": "2026-12-11T13:55:14+09:00",
  "errors": [],
  "items": [
+  {
+   "prize": "1,100만원",
+   "prize_won": 11000000,
+   "prize_first": null,
+   "target": "대학생, 직장인/일반인",
+   "univ": true,
+   "topic": null,
+   "tags": [
+    "AI",
+    "데이터",
+    "환경",
+    "게임"
+   ],
+   "event_start": "2027-02-02",
+   "event_end": "2027-02-04",
+   "event_text": "02.02(화) ~ 02.04(목): 2박 3일 현장 본선 게임잼 (HTML 또는 Godot 게임)",
+   "weekend": false,
+   "place": null,
+   "region": "서울",
+   "online": false,
+   "inperson": true,
+   "travel": false,
+   "solo": null,
+   "team_size": "1~3인",
+   "hack_mentions": 3,
+   "paid": null,
+   "fee": null,
+   "noncash": false,
+   "apply_start": "2026-12-08",
+   "id": "linkareer-370690",
+   "source": "링커리어",
+   "kind": "core",
+   "title": "BAGELJAM : CAMPUS — 서울대학교 AI 게임잼",
+   "host": "베이글코드",
+   "deadline": "2026-12-20",
+   "url": "https://linkareer.com/activity/370690",
+   "merged_ids": [
+    "linkareer-370690"
+   ],
+   "first_seen": "2026-12-11T13:55:14+09:00"
+  },
   {
    "prize": null,
    "prize_won": null,
@@ -387,7 +428,7 @@
    "kind": "core",
    "title": "[삭제] 2026 포항 MICE 창업 해커톤",
    "host": "포항시",
-   "deadline": "2026-12-10",
+   "deadline": "2026-12-11",
    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&ix=112475",
    "merged_ids": [
     "wevity-112475"
