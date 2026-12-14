@@ -1,11 +1,51 @@
 {
- "updated": "2026-12-13T16:09:08+09:00",
- "errors": [],
+ "updated": "2026-12-14T11:48:19+09:00",
+ "errors": [
+  "wevity: 목록 31/31건 실패"
+ ],
  "items": [
+  {
+   "prize": "100만원",
+   "prize_won": 1000000,
+   "prize_first": null,
+   "target": "대학생",
+   "univ": true,
+   "topic": null,
+   "tags": [
+    "AI"
+   ],
+   "event_start": "2026-12-19",
+   "event_end": "2026-12-19",
+   "event_text": "협력 기업에서 실제로 하고 있는 사무 업무를 AI로 자동화해 보는 해커톤입니다. 12월 19일 하루 동안 팀별로 만들고, 당일 발표와 심사까지 진행합니다. 심사에",
+   "weekend": true,
+   "place": null,
+   "region": "서울",
+   "online": false,
+   "inperson": true,
+   "travel": false,
+   "solo": null,
+   "team_size": "3~4인",
+   "hack_mentions": 2,
+   "paid": null,
+   "fee": null,
+   "noncash": false,
+   "apply_start": "2026-12-13",
+   "id": "linkareer-370903",
+   "source": "링커리어",
+   "kind": "core",
+   "title": "ax해커톤 1기",
+   "host": "나무서원(홈그라운드247)",
+   "deadline": "2026-12-17",
+   "url": "https://linkareer.com/activity/370903",
+   "merged_ids": [
+    "linkareer-370903"
+   ],
+   "first_seen": "2026-12-14T11:48:19+09:00"
+  },
   {
    "prize": "1,100만원",
    "prize_won": 11000000,
-   "prize_first": "500만원",
+   "prize_first": null,
    "target": "대학생, 직장인/일반인",
    "univ": true,
    "topic": null,
@@ -32,15 +72,14 @@
    "noncash": false,
    "apply_start": "2026-12-08",
    "id": "linkareer-370690",
-   "source": "링커리어 · 위비티",
+   "source": "링커리어",
    "kind": "core",
    "title": "BAGELJAM : CAMPUS — 서울대학교 AI 게임잼",
    "host": "베이글코드",
    "deadline": "2026-12-20",
    "url": "https://linkareer.com/activity/370690",
    "merged_ids": [
-    "linkareer-370690",
-    "wevity-112810"
+    "linkareer-370690"
    ],
    "first_seen": "2026-12-11T13:55:14+09:00"
   },
@@ -84,46 +123,6 @@
     "linkareer-369171"
    ],
    "first_seen": "2026-12-04T18:21:15+09:00"
-  },
-  {
-   "prize": "50만원",
-   "prize_won": 500000,
-   "prize_first": "50만원",
-   "target": "일반인, 대학생, 기타",
-   "univ": true,
-   "topic": null,
-   "tags": [
-    "AI",
-    "교육",
-    "창업"
-   ],
-   "event_start": "2026-12-15",
-   "event_end": "2026-12-16",
-   "event_text": "본대회: 12월 15일(화) ~ 16일(수), KT 대전인재개발원",
-   "weekend": false,
-   "place": null,
-   "region": "대전",
-   "online": false,
-   "inperson": true,
-   "travel": false,
-   "solo": null,
-   "team_size": "3~5인",
-   "hack_mentions": 1,
-   "paid": null,
-   "fee": null,
-   "noncash": false,
-   "apply_start": "2026-11-17",
-   "id": "wevity-112705",
-   "source": "위비티",
-   "kind": "core",
-   "title": "[대전] NEXT GEUMSAN 중부대학교 AI 해커톤 창업 디자인 경진대회",
-   "host": "중부대학교 도농복합경제지원센터",
-   "deadline": "2026-12-13",
-   "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&ix=112705",
-   "merged_ids": [
-    "wevity-112705"
-   ],
-   "first_seen": "2026-12-03T23:00:35+09:00"
   },
   {
    "prize": "100만원",
@@ -202,6 +201,44 @@
    "first_seen": "2026-12-02T18:38:55+09:00"
   },
   {
+   "prize": "350만원",
+   "prize_won": 3500000,
+   "prize_first": null,
+   "target": "대학생, 직장인/일반인",
+   "univ": true,
+   "topic": null,
+   "tags": [
+    "창업"
+   ],
+   "event_start": "2027-01-07",
+   "event_end": "2027-01-09",
+   "event_text": "충주에 모이는 건 해커톤 2박 3일(1/7~9)뿐입니다. 그 외 일정은 비대면으로 진행해, 방학에 충주를 떠나 있거나 일과 병행하는 분도 부담 없이 참여할 수 있",
+   "weekend": true,
+   "place": null,
+   "region": "충북",
+   "online": false,
+   "inperson": true,
+   "travel": false,
+   "solo": null,
+   "team_size": null,
+   "hack_mentions": 4,
+   "paid": null,
+   "fee": null,
+   "noncash": false,
+   "apply_start": "2026-12-03",
+   "id": "linkareer-368351",
+   "source": "링커리어",
+   "kind": "core",
+   "title": "[충주] FLIP 48 충주: 48시간 지역 문제해결 해커톤 참가자 모집 (대상 200만원, ~12/14)",
+   "host": "뉴키즈인베스트먼트",
+   "deadline": "2026-12-14",
+   "url": "https://linkareer.com/activity/368351",
+   "merged_ids": [
+    "linkareer-368351"
+   ],
+   "first_seen": "2026-12-01T17:00:21+09:00"
+  },
+  {
    "prize": "200만원",
    "prize_won": 2000000,
    "prize_first": "200만원",
@@ -239,47 +276,6 @@
     "linkareer-368351"
    ],
    "first_seen": "2026-12-01T17:00:21+09:00"
-  },
-  {
-   "prize": "80만원",
-   "prize_won": 800000,
-   "prize_first": null,
-   "target": "대학생, 직장인/일반인",
-   "univ": true,
-   "topic": "금산 약초 브랜드·상품 스토리 (나머지 3개는 선발 안내 때 공개)",
-   "tags": [
-    "AI",
-    "데이터",
-    "공공",
-    "교육"
-   ],
-   "event_start": null,
-   "event_end": null,
-   "event_text": null,
-   "weekend": null,
-   "place": null,
-   "region": null,
-   "online": false,
-   "inperson": true,
-   "travel": false,
-   "solo": true,
-   "team_size": "3~5인",
-   "hack_mentions": 5,
-   "paid": false,
-   "fee": "무료",
-   "noncash": false,
-   "apply_start": "2026-11-30",
-   "id": "linkareer-367844",
-   "source": "링커리어",
-   "kind": "core",
-   "title": "[짓다 해커톤] NEXT GEUMSAN 중부대 AI 해커톤 12/15~16",
-   "host": "팀모노리스",
-   "deadline": "2026-12-13",
-   "url": "https://linkareer.com/activity/367844",
-   "merged_ids": [
-    "linkareer-367844"
-   ],
-   "first_seen": "2026-12-01T02:38:22+09:00"
   },
   {
    "prize": "100만원",
@@ -323,43 +319,6 @@
    "first_seen": "2026-11-23T13:26:51+09:00"
   },
   {
-   "prize": "300만 원",
-   "prize_won": 3000000,
-   "prize_first": "홈페이지 https://allmice.org",
-   "target": null,
-   "univ": false,
-   "topic": null,
-   "tags": [
-    "창업"
-   ],
-   "event_start": null,
-   "event_end": null,
-   "event_text": null,
-   "weekend": null,
-   "place": "베니키아호텔포항",
-   "region": "경북",
-   "online": false,
-   "inperson": true,
-   "travel": false,
-   "solo": null,
-   "team_size": null,
-   "hack_mentions": 3,
-   "paid": false,
-   "fee": "무료",
-   "noncash": false,
-   "id": "wevity-112475",
-   "source": "위비티",
-   "kind": "core",
-   "title": "[삭제] 2026 포항 MICE 창업 해커톤",
-   "host": "포항시",
-   "deadline": "2026-12-13",
-   "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&ix=112475",
-   "merged_ids": [
-    "wevity-112475"
-   ],
-   "first_seen": "2026-11-20T14:40:00+09:00"
-  },
-  {
    "prize": "100만원",
    "prize_won": 1000000,
    "prize_first": null,
@@ -399,6 +358,46 @@
     "linkareer-365130"
    ],
    "first_seen": "2026-11-18T00:02:29+09:00"
+  },
+  {
+   "prize": "100만원",
+   "prize_won": 1000000,
+   "prize_first": null,
+   "target": "대학생",
+   "univ": true,
+   "topic": "중앙대학교 K-MOOC 강좌의 학습 내용 및 특장점을 반영하여 예비 수강생의 수강을 유도할 수 있는 참여형 미니게임 제작",
+   "tags": [
+    "AI",
+    "교육",
+    "게임"
+   ],
+   "event_start": null,
+   "event_end": null,
+   "event_text": null,
+   "weekend": null,
+   "place": null,
+   "region": null,
+   "online": false,
+   "inperson": false,
+   "travel": false,
+   "solo": null,
+   "team_size": null,
+   "hack_mentions": 1,
+   "paid": null,
+   "fee": null,
+   "noncash": false,
+   "apply_start": "2026-10-20",
+   "id": "linkareer-358358",
+   "source": "링커리어",
+   "kind": "core",
+   "title": "2026 AI 플레이 콘텐츠 제작 공모전 공모전",
+   "host": "중앙대학교",
+   "deadline": "2026-12-31",
+   "url": "https://linkareer.com/activity/358358",
+   "merged_ids": [
+    "linkareer-358358"
+   ],
+   "first_seen": "2026-10-22T22:33:41+09:00"
   },
   {
    "prize": "30만원",
