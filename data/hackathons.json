@@ -1,7 +1,46 @@
 {
- "updated": "2026-12-17T21:00:14+09:00",
+ "updated": "2026-12-18T02:43:49+09:00",
  "errors": [],
  "items": [
+  {
+   "prize": "4,000만원",
+   "prize_won": 40000000,
+   "prize_first": null,
+   "target": "대상 제한 없음",
+   "univ": false,
+   "topic": null,
+   "tags": [
+    "AI",
+    "게임"
+   ],
+   "event_start": null,
+   "event_end": null,
+   "event_text": null,
+   "weekend": null,
+   "place": null,
+   "region": null,
+   "online": false,
+   "inperson": false,
+   "travel": false,
+   "solo": null,
+   "team_size": null,
+   "hack_mentions": 0,
+   "paid": null,
+   "fee": null,
+   "noncash": false,
+   "apply_start": "2026-12-18",
+   "id": "linkareer-372077",
+   "source": "링커리어",
+   "kind": "loose",
+   "title": "제3회 컴투스 글로벌 게임개발 공모전 '컴:온'",
+   "host": "컴투스",
+   "deadline": "2027-02-25",
+   "url": "https://linkareer.com/activity/372077",
+   "merged_ids": [
+    "linkareer-372077"
+   ],
+   "first_seen": "2026-12-18T02:43:49+09:00"
+  },
   {
    "prize": "1,000만원",
    "prize_won": 10000000,
@@ -15,9 +54,9 @@
     "금융",
     "교육"
    ],
-   "event_start": "2026-12-17",
-   "event_end": "2026-12-17",
-   "event_text": "키움증권 준법감시인 심사필 제2026-01940호 (2026.12.17 ~ 2027.12.16)",
+   "event_start": "2027-02-26",
+   "event_end": "2027-02-26",
+   "event_text": "시상 : 2027.02.26(금)",
    "weekend": false,
    "place": null,
    "region": null,
@@ -73,50 +112,12 @@
    "kind": "core",
    "title": "[삭제] 2026 포항 MICE 창업 해커톤",
    "host": "포항시",
-   "deadline": "2026-12-17",
+   "deadline": "2026-12-19",
    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&ix=112475",
    "merged_ids": [
     "wevity-112475"
    ],
    "first_seen": "2026-12-15T08:44:21+09:00"
-  },
-  {
-   "prize": "100만원",
-   "prize_won": 1000000,
-   "prize_first": null,
-   "target": "대학생",
-   "univ": true,
-   "topic": null,
-   "tags": [
-    "AI"
-   ],
-   "event_start": "2026-12-19",
-   "event_end": "2026-12-19",
-   "event_text": "협력 기업에서 실제로 하고 있는 사무 업무를 AI로 자동화해 보는 해커톤입니다. 12월 19일 하루 동안 팀별로 만들고, 당일 발표와 심사까지 진행합니다. 심사에",
-   "weekend": true,
-   "place": null,
-   "region": "서울",
-   "online": false,
-   "inperson": true,
-   "travel": false,
-   "solo": null,
-   "team_size": "3~4인",
-   "hack_mentions": 2,
-   "paid": null,
-   "fee": null,
-   "noncash": false,
-   "apply_start": "2026-12-13",
-   "id": "linkareer-370903",
-   "source": "링커리어",
-   "kind": "core",
-   "title": "ax해커톤 1기",
-   "host": "나무서원(홈그라운드247)",
-   "deadline": "2026-12-17",
-   "url": "https://linkareer.com/activity/370903",
-   "merged_ids": [
-    "linkareer-370903"
-   ],
-   "first_seen": "2026-12-14T11:48:19+09:00"
   },
   {
    "prize": "1,100만원",
@@ -273,7 +274,7 @@
    "kind": "core",
    "title": "제1회 서울국제AI광고영상제 (SIADAFF)",
    "host": "(주)케이미디어진흥원",
-   "deadline": "2027-01-07",
+   "deadline": "2027-01-08",
    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&ix=112508",
    "merged_ids": [
     "wevity-112508"
@@ -354,7 +355,7 @@
    "kind": "core",
    "title": "2026 AI 플레이 콘텐츠 제작 공모전",
    "host": "중앙대학교",
-   "deadline": "2026-12-31",
+   "deadline": "2027-01-01",
    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&ix=111800",
    "merged_ids": [
     "wevity-111800",
