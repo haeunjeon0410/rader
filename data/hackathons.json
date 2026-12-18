@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-18T11:58:29+09:00",
+ "updated": "2026-12-18T20:42:28+09:00",
  "errors": [],
  "items": [
   {
-   "prize": "4,000만원",
-   "prize_won": 40000000,
-   "prize_first": null,
-   "target": "대상 제한 없음",
-   "univ": false,
+   "prize": "5천만원~3천만원",
+   "prize_won": 50000000,
+   "prize_first": "2,000만원",
+   "target": "일반인, 대학생, 청소년, 기타",
+   "univ": true,
    "topic": null,
    "tags": [
     "AI",
@@ -28,15 +28,16 @@
    "paid": null,
    "fee": null,
    "noncash": false,
-   "apply_start": "2026-12-18",
-   "id": "linkareer-372077",
-   "source": "링커리어",
+   "apply_start": "2026-12-23",
+   "id": "wevity-112947",
+   "source": "위비티 · 링커리어",
    "kind": "loose",
-   "title": "제3회 컴투스 글로벌 게임개발 공모전 '컴:온'",
+   "title": "제3회 컴투스 글로벌 게임개발 공모전",
    "host": "컴투스",
    "deadline": "2027-02-25",
-   "url": "https://linkareer.com/activity/372077",
+   "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&ix=112947",
    "merged_ids": [
+    "wevity-112947",
     "linkareer-372077"
    ],
    "first_seen": "2026-12-18T02:43:49+09:00"
@@ -112,7 +113,7 @@
    "kind": "core",
    "title": "[삭제] 2026 포항 MICE 창업 해커톤",
    "host": "포항시",
-   "deadline": "2026-12-19",
+   "deadline": "2026-12-18",
    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&ix=112475",
    "merged_ids": [
     "wevity-112475"
@@ -147,13 +148,13 @@
    "paid": null,
    "fee": null,
    "noncash": false,
-   "apply_start": "2026-12-08",
+   "apply_start": "2026-12-07",
    "id": "linkareer-370690",
    "source": "링커리어 · 위비티",
    "kind": "core",
    "title": "BAGELJAM : CAMPUS — 서울대학교 AI 게임잼",
    "host": "베이글코드",
-   "deadline": "2026-12-20",
+   "deadline": "2026-12-27",
    "url": "https://linkareer.com/activity/370690",
    "merged_ids": [
     "linkareer-370690",
@@ -274,7 +275,7 @@
    "kind": "core",
    "title": "제1회 서울국제AI광고영상제 (SIADAFF)",
    "host": "(주)케이미디어진흥원",
-   "deadline": "2027-01-08",
+   "deadline": "2027-01-07",
    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&ix=112508",
    "merged_ids": [
     "wevity-112508"
