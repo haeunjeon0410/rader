@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T11:54:34+09:00",
+ "updated": "2026-12-19T20:10:00+09:00",
  "errors": [],
  "items": [
   {
@@ -34,7 +34,7 @@
    "kind": "loose",
    "title": "제3회 컴투스 글로벌 게임개발 공모전",
    "host": "컴투스",
-   "deadline": "2027-02-26",
+   "deadline": "2027-02-25",
    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&ix=112947",
    "merged_ids": [
     "wevity-112947",
@@ -113,7 +113,7 @@
    "kind": "core",
    "title": "[삭제] 2026 포항 MICE 창업 해커톤",
    "host": "포항시",
-   "deadline": "2026-12-20",
+   "deadline": "2026-12-19",
    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&ix=112475",
    "merged_ids": [
     "wevity-112475"
@@ -275,7 +275,7 @@
    "kind": "core",
    "title": "제1회 서울국제AI광고영상제 (SIADAFF)",
    "host": "(주)케이미디어진흥원",
-   "deadline": "2027-01-08",
+   "deadline": "2027-01-07",
    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&ix=112508",
    "merged_ids": [
     "wevity-112508"
@@ -356,7 +356,7 @@
    "kind": "core",
    "title": "2026 AI 플레이 콘텐츠 제작 공모전",
    "host": "중앙대학교",
-   "deadline": "2027-01-01",
+   "deadline": "2026-12-31",
    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&ix=111800",
    "merged_ids": [
     "wevity-111800",
