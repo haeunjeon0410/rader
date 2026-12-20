@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T20:18:27+09:00",
+ "updated": "2026-12-21T01:27:26+09:00",
  "errors": [],
  "items": [
   {
@@ -34,7 +34,7 @@
    "kind": "loose",
    "title": "제3회 컴투스 글로벌 게임개발 공모전",
    "host": "컴투스",
-   "deadline": "2027-02-25",
+   "deadline": "2027-02-26",
    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&ix=112947",
    "merged_ids": [
     "wevity-112947",
@@ -113,7 +113,7 @@
    "kind": "core",
    "title": "[삭제] 2026 포항 MICE 창업 해커톤",
    "host": "포항시",
-   "deadline": "2026-12-20",
+   "deadline": "2026-12-22",
    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&ix=112475",
    "merged_ids": [
     "wevity-112475"
@@ -123,7 +123,7 @@
   {
    "prize": "1,100만원",
    "prize_won": 11000000,
-   "prize_first": "500만원",
+   "prize_first": null,
    "target": "대학생, 직장인/일반인",
    "univ": true,
    "topic": null,
@@ -150,15 +150,14 @@
    "noncash": false,
    "apply_start": "2026-12-07",
    "id": "linkareer-370690",
-   "source": "링커리어 · 위비티",
+   "source": "링커리어",
    "kind": "core",
    "title": "BAGELJAM : CAMPUS — 서울대학교 AI 게임잼",
    "host": "베이글코드",
    "deadline": "2026-12-27",
    "url": "https://linkareer.com/activity/370690",
    "merged_ids": [
-    "linkareer-370690",
-    "wevity-112810"
+    "linkareer-370690"
    ],
    "first_seen": "2026-12-11T13:55:14+09:00"
   },
@@ -175,10 +174,10 @@
     "환경",
     "교육"
    ],
-   "event_start": "2026-12-08",
-   "event_end": "2026-12-20",
-   "event_text": "12/8 ~ 12/20 해커톤 참여 및 산출물 작성",
-   "weekend": true,
+   "event_start": null,
+   "event_end": null,
+   "event_text": null,
+   "weekend": null,
    "place": "온라인 · 서울 (한국 시간 기준)",
    "region": "서울",
    "online": false,
@@ -275,7 +274,7 @@
    "kind": "core",
    "title": "제1회 서울국제AI광고영상제 (SIADAFF)",
    "host": "(주)케이미디어진흥원",
-   "deadline": "2027-01-07",
+   "deadline": "2027-01-08",
    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&ix=112508",
    "merged_ids": [
     "wevity-112508"
@@ -356,7 +355,7 @@
    "kind": "core",
    "title": "2026 AI 플레이 콘텐츠 제작 공모전",
    "host": "중앙대학교",
-   "deadline": "2026-12-31",
+   "deadline": "2027-01-01",
    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&ix=111800",
    "merged_ids": [
     "wevity-111800",
