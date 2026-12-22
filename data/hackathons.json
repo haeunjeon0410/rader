@@ -1,7 +1,48 @@
 {
- "updated": "2026-12-22T13:39:56+09:00",
+ "updated": "2026-12-22T22:06:00+09:00",
  "errors": [],
  "items": [
+  {
+   "prize": null,
+   "prize_won": null,
+   "prize_first": null,
+   "target": "대학생, 직장인/일반인",
+   "univ": true,
+   "topic": null,
+   "tags": [
+    "AI",
+    "교육",
+    "보안",
+    "창업"
+   ],
+   "event_start": null,
+   "event_end": null,
+   "event_text": null,
+   "weekend": null,
+   "place": null,
+   "region": null,
+   "online": false,
+   "inperson": false,
+   "travel": false,
+   "solo": null,
+   "team_size": null,
+   "hack_mentions": 3,
+   "paid": null,
+   "fee": null,
+   "noncash": false,
+   "apply_start": "2026-12-22",
+   "id": "linkareer-372944",
+   "source": "링커리어",
+   "kind": "core",
+   "title": "[참가자 모집] CAU AI 창업 해커톤",
+   "host": "(주)스타트런",
+   "deadline": "2027-01-03",
+   "url": "https://linkareer.com/activity/372944",
+   "merged_ids": [
+    "linkareer-372944"
+   ],
+   "first_seen": "2026-12-22T22:06:00+09:00"
+  },
   {
    "prize": "5천만원~3천만원",
    "prize_won": 50000000,
@@ -123,7 +164,7 @@
   {
    "prize": "1,100만원",
    "prize_won": 11000000,
-   "prize_first": null,
+   "prize_first": "500만원",
    "target": "대학생, 직장인/일반인",
    "univ": true,
    "topic": null,
@@ -150,14 +191,15 @@
    "noncash": false,
    "apply_start": "2026-12-07",
    "id": "linkareer-370690",
-   "source": "링커리어",
+   "source": "링커리어 · 위비티",
    "kind": "core",
    "title": "BAGELJAM : CAMPUS — 서울대학교 AI 게임잼",
    "host": "베이글코드",
    "deadline": "2026-12-27",
    "url": "https://linkareer.com/activity/370690",
    "merged_ids": [
-    "linkareer-370690"
+    "linkareer-370690",
+    "wevity-112810"
    ],
    "first_seen": "2026-12-11T13:55:14+09:00"
   },
