@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T12:55:34+09:00",
+ "updated": "2026-12-24T21:53:59+09:00",
  "errors": [],
  "items": [
   {
@@ -345,7 +345,7 @@
    "travel": false,
    "solo": null,
    "team_size": null,
-   "hack_mentions": 1,
+   "hack_mentions": 3,
    "paid": null,
    "fee": null,
    "noncash": false,
