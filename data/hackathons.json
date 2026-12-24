@@ -1,7 +1,46 @@
 {
- "updated": "2026-12-24T07:22:14+09:00",
+ "updated": "2026-12-24T12:55:34+09:00",
  "errors": [],
  "items": [
+  {
+   "prize": "450만원",
+   "prize_won": 4500000,
+   "prize_first": null,
+   "target": "대학생",
+   "univ": true,
+   "topic": null,
+   "tags": [
+    "AI",
+    "교육"
+   ],
+   "event_start": "2027-01-13",
+   "event_end": "2027-01-13",
+   "event_text": "합격 발표 : 1/13 (수)",
+   "weekend": false,
+   "place": null,
+   "region": null,
+   "online": false,
+   "inperson": true,
+   "travel": false,
+   "solo": false,
+   "team_size": null,
+   "hack_mentions": 0,
+   "paid": null,
+   "fee": null,
+   "noncash": false,
+   "apply_start": "2026-12-22",
+   "id": "linkareer-373390",
+   "source": "링커리어",
+   "kind": "core",
+   "title": "NEXT PRODUCT : 피지컬 AI 메이커톤",
+   "host": "makeitall",
+   "deadline": "2027-01-10",
+   "url": "https://linkareer.com/activity/373390",
+   "merged_ids": [
+    "linkareer-373390"
+   ],
+   "first_seen": "2026-12-24T12:55:34+09:00"
+  },
   {
    "prize": null,
    "prize_won": null,
@@ -75,7 +114,7 @@
    "kind": "loose",
    "title": "제3회 컴투스 글로벌 게임개발 공모전",
    "host": "컴투스",
-   "deadline": "2027-02-26",
+   "deadline": "2027-02-25",
    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&ix=112947",
    "merged_ids": [
     "wevity-112947",
@@ -154,7 +193,7 @@
    "kind": "core",
    "title": "[삭제] 2026 포항 MICE 창업 해커톤",
    "host": "포항시",
-   "deadline": "2026-12-25",
+   "deadline": "2026-12-24",
    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&ix=112475",
    "merged_ids": [
     "wevity-112475"
@@ -275,7 +314,7 @@
    "kind": "core",
    "title": "제1회 서울국제AI광고영상제 (SIADAFF)",
    "host": "(주)케이미디어진흥원",
-   "deadline": "2027-01-08",
+   "deadline": "2027-01-07",
    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&ix=112508",
    "merged_ids": [
     "wevity-112508"
@@ -356,7 +395,7 @@
    "kind": "core",
    "title": "2026 AI 플레이 콘텐츠 제작 공모전",
    "host": "중앙대학교",
-   "deadline": "2027-01-01",
+   "deadline": "2026-12-31",
    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&ix=111800",
    "merged_ids": [
     "wevity-111800",
