@@ -1,7 +1,45 @@
 {
- "updated": "2026-12-28T12:42:22+09:00",
+ "updated": "2026-12-28T23:58:48+09:00",
  "errors": [],
  "items": [
+  {
+   "prize": "500만원",
+   "prize_won": 5000000,
+   "prize_first": "홈페이지 https://www.roboost.gg/winterjam/",
+   "target": "일반인, 대학생, 청소년",
+   "univ": true,
+   "topic": null,
+   "tags": [
+    "게임"
+   ],
+   "event_start": "2027-01-20",
+   "event_end": "2027-01-20",
+   "event_text": "본선 발표: 2027년 1월 20일(수) 12:00, 최대 10팀",
+   "weekend": false,
+   "place": null,
+   "region": null,
+   "online": false,
+   "inperson": true,
+   "travel": false,
+   "solo": null,
+   "team_size": null,
+   "hack_mentions": 0,
+   "paid": false,
+   "fee": "는 없습니다.",
+   "noncash": false,
+   "apply_start": "2026-12-18",
+   "id": "wevity-113113",
+   "source": "위비티",
+   "kind": "core",
+   "title": "스마트플레이 로블록스 윈터 잼 (로블록스 게임 개발 공모전)",
+   "host": "스마트플레이",
+   "deadline": "2026-12-31",
+   "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&ix=113113",
+   "merged_ids": [
+    "wevity-113113"
+   ],
+   "first_seen": "2026-12-28T23:58:48+09:00"
+  },
   {
    "prize": "450만원",
    "prize_won": 4500000,
@@ -131,9 +169,9 @@
    "topic": null,
    "tags": [
     "AI",
+    "데이터",
     "환경",
-    "금융",
-    "교육"
+    "금융"
    ],
    "event_start": "2027-02-26",
    "event_end": "2027-02-26",
