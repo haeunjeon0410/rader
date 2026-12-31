@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T13:05:52+09:00",
+ "updated": "2026-12-31T22:36:38+09:00",
  "errors": [],
  "items": [
   {
@@ -161,22 +161,19 @@
    "first_seen": "2026-12-18T02:43:49+09:00"
   },
   {
-   "prize": "1,000만원",
+   "prize": "1천만원이하",
    "prize_won": 10000000,
-   "prize_first": null,
-   "target": "대학생",
+   "prize_first": "500만원",
+   "target": "대학생, 기타",
    "univ": true,
    "topic": null,
    "tags": [
-    "AI",
-    "데이터",
-    "환경",
-    "금융"
+    "AI"
    ],
-   "event_start": "2027-02-26",
-   "event_end": "2027-02-26",
-   "event_text": "시상 : 2027.02.26(금)",
-   "weekend": false,
+   "event_start": "2027-02-13",
+   "event_end": "2027-02-14",
+   "event_text": "본선 기간: 2027.02.13(토) ~ 02.14(일)",
+   "weekend": true,
    "place": null,
    "region": null,
    "online": false,
@@ -184,19 +181,20 @@
    "travel": false,
    "solo": null,
    "team_size": null,
-   "hack_mentions": 4,
+   "hack_mentions": 1,
    "paid": null,
    "fee": null,
    "noncash": false,
    "apply_start": "2026-12-17",
-   "id": "linkareer-371394",
-   "source": "링커리어",
+   "id": "wevity-113148",
+   "source": "위비티 · 링커리어",
    "kind": "core",
-   "title": "[키움증권] 제 1회 AI 트레이딩 에이전트 해커톤 참가자 모집",
+   "title": "제 1회 키움증권 AI 트레이딩 에이전트 해커톤",
    "host": "키움증권",
    "deadline": "2027-01-22",
-   "url": "https://linkareer.com/activity/371394",
+   "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&ix=113148",
    "merged_ids": [
+    "wevity-113148",
     "linkareer-371394"
    ],
    "first_seen": "2026-12-17T12:44:40+09:00"
