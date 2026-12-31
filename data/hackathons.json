@@ -1,45 +1,7 @@
 {
- "updated": "2026-12-31T22:36:38+09:00",
+ "updated": "2027-01-01T07:54:37+09:00",
  "errors": [],
  "items": [
-  {
-   "prize": "500만원",
-   "prize_won": 5000000,
-   "prize_first": "홈페이지 https://www.roboost.gg/winterjam/",
-   "target": "일반인, 대학생, 청소년",
-   "univ": true,
-   "topic": null,
-   "tags": [
-    "게임"
-   ],
-   "event_start": "2027-01-20",
-   "event_end": "2027-01-20",
-   "event_text": "본선 발표: 2027년 1월 20일(수) 12:00, 최대 10팀",
-   "weekend": false,
-   "place": null,
-   "region": null,
-   "online": false,
-   "inperson": true,
-   "travel": false,
-   "solo": null,
-   "team_size": null,
-   "hack_mentions": 0,
-   "paid": false,
-   "fee": "는 없습니다.",
-   "noncash": false,
-   "apply_start": "2026-12-18",
-   "id": "wevity-113113",
-   "source": "위비티",
-   "kind": "core",
-   "title": "스마트플레이 로블록스 윈터 잼 (로블록스 게임 개발 공모전)",
-   "host": "스마트플레이",
-   "deadline": "2026-12-31",
-   "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&ix=113113",
-   "merged_ids": [
-    "wevity-113113"
-   ],
-   "first_seen": "2026-12-28T23:58:48+09:00"
-  },
   {
    "prize": "450만원",
    "prize_won": 4500000,
@@ -152,7 +114,7 @@
    "kind": "loose",
    "title": "제3회 컴투스 글로벌 게임개발 공모전",
    "host": "컴투스",
-   "deadline": "2027-02-25",
+   "deadline": "2027-02-26",
    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&ix=112947",
    "merged_ids": [
     "wevity-112947",
@@ -191,7 +153,7 @@
    "kind": "core",
    "title": "제 1회 키움증권 AI 트레이딩 에이전트 해커톤",
    "host": "키움증권",
-   "deadline": "2027-01-22",
+   "deadline": "2027-01-23",
    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&ix=113148",
    "merged_ids": [
     "wevity-113148",
@@ -209,10 +171,10 @@
    "tags": [
     "창업"
    ],
-   "event_start": null,
-   "event_end": null,
-   "event_text": null,
-   "weekend": null,
+   "event_start": "2027-12-05",
+   "event_end": "2027-12-05",
+   "event_text": "12. 5.(토) 09:00 성과 발표와 심사",
+   "weekend": true,
    "place": "베니키아호텔포항",
    "region": "경북",
    "online": false,
@@ -229,7 +191,7 @@
    "kind": "core",
    "title": "[삭제] 2026 포항 MICE 창업 해커톤",
    "host": "포항시",
-   "deadline": "2026-12-31",
+   "deadline": "2027-01-02",
    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&ix=112475",
    "merged_ids": [
     "wevity-112475"
@@ -308,53 +270,12 @@
    "kind": "core",
    "title": "제1회 서울국제AI광고영상제 (SIADAFF)",
    "host": "(주)케이미디어진흥원",
-   "deadline": "2027-01-07",
+   "deadline": "2027-01-08",
    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&ix=112508",
    "merged_ids": [
     "wevity-112508"
    ],
    "first_seen": "2026-11-23T13:26:51+09:00"
-  },
-  {
-   "prize": "30만원",
-   "prize_won": 300000,
-   "prize_first": "30만원",
-   "target": "기타",
-   "univ": false,
-   "topic": "중앙대학교 K-MOOC 강좌의 학습 내용 및 특장점을 반영하여 예비 수강생의 수강을 유도할 수 있는 참여형 미니게임 제작",
-   "tags": [
-    "AI",
-    "교육",
-    "게임"
-   ],
-   "event_start": null,
-   "event_end": null,
-   "event_text": null,
-   "weekend": null,
-   "place": null,
-   "region": null,
-   "online": false,
-   "inperson": false,
-   "travel": false,
-   "solo": null,
-   "team_size": null,
-   "hack_mentions": 1,
-   "paid": null,
-   "fee": null,
-   "noncash": false,
-   "apply_start": "2026-10-20",
-   "id": "wevity-111800",
-   "source": "위비티 · 링커리어",
-   "kind": "core",
-   "title": "2026 AI 플레이 콘텐츠 제작 공모전",
-   "host": "중앙대학교",
-   "deadline": "2026-12-31",
-   "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&ix=111800",
-   "merged_ids": [
-    "wevity-111800",
-    "linkareer-358358"
-   ],
-   "first_seen": "2026-10-22T22:33:41+09:00"
   }
  ]
 }
