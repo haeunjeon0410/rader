@@ -1,7 +1,48 @@
 {
- "updated": "2027-01-01T23:04:48+09:00",
+ "updated": "2027-01-02T07:58:06+09:00",
  "errors": [],
  "items": [
+  {
+   "prize": "65만원",
+   "prize_won": 650000,
+   "prize_first": null,
+   "target": "대학생, 직장인/일반인",
+   "univ": true,
+   "topic": null,
+   "tags": [
+    "AI",
+    "데이터",
+    "환경",
+    "금융"
+   ],
+   "event_start": "2027-01-11",
+   "event_end": "2027-01-11",
+   "event_text": "참가자 발표 : 1/11(월) 21:00",
+   "weekend": false,
+   "place": "마루180 B1 이벤트홀 (서울 강남구 역삼로 180)",
+   "region": "서울",
+   "online": false,
+   "inperson": true,
+   "travel": false,
+   "solo": null,
+   "team_size": null,
+   "hack_mentions": 4,
+   "paid": null,
+   "fee": null,
+   "noncash": false,
+   "apply_start": "2027-01-02",
+   "id": "linkareer-374975",
+   "source": "링커리어",
+   "kind": "core",
+   "title": "목업 말고 실제 이체까지! 금융 AI 해커톤 참가자 모집 [Bank in Terminal]",
+   "host": "(주)스위그",
+   "deadline": "2027-01-10",
+   "url": "https://linkareer.com/activity/374975",
+   "merged_ids": [
+    "linkareer-374975"
+   ],
+   "first_seen": "2027-01-02T07:58:06+09:00"
+  },
   {
    "prize": "450만원",
    "prize_won": 4500000,
@@ -114,7 +155,7 @@
    "kind": "loose",
    "title": "제3회 컴투스 글로벌 게임개발 공모전",
    "host": "컴투스",
-   "deadline": "2027-02-25",
+   "deadline": "2027-02-26",
    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&ix=112947",
    "merged_ids": [
     "wevity-112947",
@@ -153,7 +194,7 @@
    "kind": "core",
    "title": "제 1회 키움증권 AI 트레이딩 에이전트 해커톤",
    "host": "키움증권",
-   "deadline": "2027-01-22",
+   "deadline": "2027-01-23",
    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&ix=113148",
    "merged_ids": [
     "wevity-113148",
@@ -191,7 +232,7 @@
    "kind": "core",
    "title": "[삭제] 2026 포항 MICE 창업 해커톤",
    "host": "포항시",
-   "deadline": "2027-01-01",
+   "deadline": "2027-01-03",
    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&ix=112475",
    "merged_ids": [
     "wevity-112475"
@@ -270,7 +311,7 @@
    "kind": "core",
    "title": "제1회 서울국제AI광고영상제 (SIADAFF)",
    "host": "(주)케이미디어진흥원",
-   "deadline": "2027-01-07",
+   "deadline": "2027-01-08",
    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&ix=112508",
    "merged_ids": [
     "wevity-112508"
